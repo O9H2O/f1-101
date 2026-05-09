@@ -1,0 +1,5 @@
+:HL["/f1-101/_next/static/chunks/01a5a14jivvq3.css","style"]
+:HL["/f1-101/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/f1-101/_next/static/media/d9b5d46d9a89ffe6-s.p.0agk34fg-1.z0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/f1-101/_next/static/media/ddf6ae3f623ba878-s.p.0yabx1ygi_y9y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"teams","param":null,"prefetchHints":0,"slots":{"children":{"name":"team","param":{"type":"d","key":"alpine","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"ICoSN-ejP34o4d2j0A1Ou"}
